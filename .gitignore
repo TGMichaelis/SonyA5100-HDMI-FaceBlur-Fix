@@ -1,0 +1,10 @@
+*.keystore
+*.jks
+*.o
+.build/
+__pycache__/
+*.pyc
+firmware/
+dumps/
+.DS_Store
+Thumbs.db
